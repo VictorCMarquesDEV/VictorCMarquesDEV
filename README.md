@@ -1,10 +1,10 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0b3a53,100:1f6feb&height=220&section=header&text=Victor%20Cavalcanti&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Analista%20de%20Qualidade%20de%20Software%20%C2%B7%20QA&descAlignY=58&descSize=18" alt="Victor Cavalcanti" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:F0820E,100:F0820E&height=220&section=header&text=Victor%20Cavalcanti&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Analista%20de%20Qualidade%20de%20Software%20%C2%B7%20QA&descAlignY=58&descSize=18" alt="Victor Cavalcanti" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Automa%C3%A7%C3%A3o+de+testes+web+e+mobile;Cypress+%C2%B7+Maestro+%C2%B7+Robot+Framework;Backlog+de+bugs%3A+90+%E2%86%92+menos+de+10;CTO+da+Conduzzir" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=F0820E&center=true&vCenter=true&width=640&lines=Automa%C3%A7%C3%A3o+de+testes+web+e+mobile;Cypress+%C2%B7+Maestro+%C2%B7+Robot+Framework;Backlog+de+bugs%3A+90+%E2%86%92+menos+de+10;CTO+da+Conduzzir" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -17,8 +17,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/QA-desde%20mai%2F2025-1f6feb?style=flat-square" />
-  <img src="https://img.shields.io/badge/Petrolina--PE-Brasil-0b3a53?style=flat-square" />
+  <img src="https://img.shields.io/badge/QA-desde%20mai%2F2025-F0820E?style=flat-square" />
+  <img src="https://img.shields.io/badge/Petrolina--PE-Brasil-F0820E?style=flat-square" />
   <img src="https://img.shields.io/badge/aberto%20a-vagas%20remotas%20de%20QA-2ea043?style=flat-square" />
 </p>
 
@@ -78,7 +78,7 @@ Sou estudante de **Engenharia da Computação na UNIVASF** e **CTO da Conduzzir*
 
 <p>
   <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" />
-  <img src="https://img.shields.io/badge/Maestro-mobile-1f6feb?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Maestro-mobile-F0820E?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Robot%20Framework-000000?style=for-the-badge&logo=robotframework&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" />
@@ -116,7 +116,7 @@ Plataforma que conecta alunos de habilitação a instrutores autônomos.
 - CI/CD em 10 repositórios (lint, typecheck, auditoria e testes)
 - Homologação de pagamentos com a Asaas: pagamento, estorno, repasse e webhooks
 
-<a href="https://links.conduzzir.com.br"><img src="https://img.shields.io/badge/ver%20mais-1f6feb?style=flat-square" /></a>
+<a href="https://links.conduzzir.com.br"><img src="https://img.shields.io/badge/ver%20mais-F0820E?style=flat-square" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -201,7 +201,7 @@ Início da graduação na UNIVASF e desenvolvimento do módulo de integração E
   <a href="mailto:victorcmarques.dev@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/dev-vcm/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://www.instagram.com/dev_vcm/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://links.conduzzir.com.br/dev_vcm"><img src="https://img.shields.io/badge/Portf%C3%B3lio-1f6feb?style=for-the-badge&logo=linktree&logoColor=white" /></a>
+  <a href="https://links.conduzzir.com.br/dev_vcm"><img src="https://img.shields.io/badge/Portf%C3%B3lio-F0820E?style=for-the-badge&logo=linktree&logoColor=white" /></a>
 </p>
 
 <!-- Cobrinha das contribuições: só aparece depois de rodar o workflow .github/workflows/snake.yml -->
@@ -212,4 +212,4 @@ Início da graduação na UNIVASF e desenvolvimento do módulo de integração E
   </picture>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:0b3a53,100:0d1117&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F0820E,50:F0820E,100:0d1117&height=120&section=footer" width="100%" />
